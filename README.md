@@ -1,7 +1,3 @@
-
-
-Uploading My Boyfriend's Understanding of Women Is Honestly a National Emergency 💀😭.mp4…
-
 # 🎬 Reddit Story Shorts Creator
 
 **Turn Reddit stories into short-form video content.**
@@ -18,7 +14,7 @@ Explore the video examples:
 
 https://github.com/user-attachments/assets/3ab44e8d-4f36-40be-8c37-6f6883276b3f
 
-
+https://github.com/user-attachments/assets/451e7a2c-0233-4982-82e7-d6b48db65184
 
 ---
 
