@@ -10,11 +10,9 @@ Reddit Story Shorts Creator is a project focused on creating short-form videos f
 
 Explore the video examples:
 
+[https://github.com/user-attachments/assets/3ab44e8d-4f36-40be-8c37-6f6883276b3f](https://github.com/user-attachments/assets/3ab44e8d-4f36-40be-8c37-6f6883276b3f)
 
-
-https://github.com/user-attachments/assets/3ab44e8d-4f36-40be-8c37-6f6883276b3f
-
-https://github.com/user-attachments/assets/451e7a2c-0233-4982-82e7-d6b48db65184
+[https://github.com/user-attachments/assets/451e7a2c-0233-4982-82e7-d6b48db65184](https://github.com/user-attachments/assets/451e7a2c-0233-4982-82e7-d6b48db65184)
 
 ---
 
@@ -44,25 +42,58 @@ The project showcases the concept through story-driven video examples.
 
 ### Prerequisites
 
-Install the dependencies and tools required by the project.
+- [Git](https://git-scm.com/downloads) installed on your system.
+- Required project dependencies (to be documented).
 
 ### Installation
 
-Clone the repository:
+**1. Clone the Repository**
 
-```bash
-git clone YOUR_REPOSITORY_URL
+Choose your operating system and run the corresponding command in your terminal.
+
+\<details> \<summary>🪟 Windows (PowerShell / Windows Terminal / CMD)\</summary>
+
+```powershell
+git clone https://github.com/vxanarchy/reddit-story-shorts.git
 ```
 
-Navigate into the project directory:
+\</details>
+
+\<details> \<summary>🍎 macOS (Terminal)\</summary>
 
 ```bash
-cd Reddit-Story-Shorts-Creator
+git clone https://github.com/vxanarchy/reddit-story-shorts.git
 ```
 
-Install dependencies and follow the setup instructions for the project's actual technology stack.
+\</details>
 
-> Installation commands and configuration instructions will be added once the project setup is documented.
+\<details> \<summary>🐧 Linux (Ubuntu / Debian / Fedora / Arch)\</summary>
+
+```bash
+git clone https://github.com/vxanarchy/reddit-story-shorts.git
+```
+
+\</details>
+
+\<details> \<summary>🖥️ BSD (FreeBSD / OpenBSD / NetBSD)\</summary>
+
+```bash
+git clone https://github.com/vxanarchy/reddit-story-shorts.git
+```
+
+\</details>
+
+**2. Navigate to the Project Directory**
+
+```bash
+cd reddit-story-shorts
+```
+
+**3. Install Dependencies**
+
+Install the dependencies and follow the setup instructions for the project's actual technology stack.
+
+> Detailed installation commands and configuration instructions will be added once the project setup is documented.
 
 ## 📁 Project Structure
 
