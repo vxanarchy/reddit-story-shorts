@@ -6,7 +6,7 @@ Reddit Story Shorts Creator is a project focused on creating short-form videos f
 
 ---
 
-## 📺 Demo
+## 📺Demo
 
 Explore the video examples:
 
@@ -20,7 +20,7 @@ Explore the video examples:
 
 Reddit Story Shorts Creator is built around the idea of transforming engaging story-based content into a format suitable for short-form video platforms.
 
-The project showcases the concept through story-driven video examples.
+The project showcases the concept through story-driven video examples and provides an AI skill that can help streamline the content creation workflow.
 
 ## 🎯 Project Goals
 
@@ -43,57 +43,42 @@ The project showcases the concept through story-driven video examples.
 ### Prerequisites
 
 - [Git](https://git-scm.com/downloads) installed on your system.
-- Required project dependencies (to be documented).
+- An AI coding desktop app, such as Claude Code Desktop or OpenCode Desktop.
 
 ### Installation
 
 **1. Clone the Repository**
 
-Choose your operating system and run the corresponding command in your terminal.
+Choose your operating system and run the corresponding commands.
 
-\<details> \<summary>🪟 Windows (PowerShell / Windows Terminal / CMD)\</summary>
+\<details>
+\<summary>🪟 Windows (PowerShell / Windows Terminal / CMD)\</summary>
 
 ```powershell
 git clone https://github.com/vxanarchy/reddit-story-shorts.git
-```
-
-\</details>
-
-\<details> \<summary>🍎 macOS (Terminal)\</summary>
-
-```bash
-git clone https://github.com/vxanarchy/reddit-story-shorts.git
-```
-
-\</details>
-
-\<details> \<summary>🐧 Linux (Ubuntu / Debian / Fedora / Arch)\</summary>
-
-```bash
-git clone https://github.com/vxanarchy/reddit-story-shorts.git
-```
-
-\</details>
-
-\<details> \<summary>🖥️ BSD (FreeBSD / OpenBSD / NetBSD)\</summary>
-
-```bash
-git clone https://github.com/vxanarchy/reddit-story-shorts.git
-```
-
-\</details>
-
-**2. Navigate to the Project Directory**
-
-```bash
 cd reddit-story-shorts
 ```
 
-**3. Install Dependencies**
+\</details>
 
-Install the dependencies and follow the setup instructions for the project's actual technology stack.
+\<details> \<summary>🍎 macOS / 🐧 Linux (Terminal)\</summary>
 
-> Detailed installation commands and configuration instructions will be added once the project setup is documented.
+```bash
+git clone https://github.com/vxanarchy/reddit-story-shorts.git
+cd reddit-story-shorts
+```
+
+\</details>
+
+**2. Install the Skill Using an AI Desktop App**
+
+Open your preferred AI coding desktop app, such as Claude Code Desktop or OpenCode Desktop, and paste this prompt:
+
+```text
+Set up and install the Reddit Story Shorts Creator skill from https://github.com/vxanarchy/reddit-story-shorts. Read the repository instructions and install the skill in the correct location for this desktop app.
+```
+
+The AI agent will guide the setup according to the app and its supported skill installation method.
 
 ## 📁 Project Structure
 
