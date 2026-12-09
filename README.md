@@ -10,7 +10,11 @@ Reddit Story Shorts Creator is a project focused on creating short-form videos f
 
 Explore the video examples:
 
-\<table> \<tr> \<td align="center" width="50%"> \<a href="[https://youtube.com/shorts/UmqPKsvLTkU](https://youtube.com/shorts/UmqPKsvLTkU)"> \<img src="[https://img.youtube.com/vi/UmqPKsvLTkU/hqdefault.jpg](https://img.youtube.com/vi/UmqPKsvLTkU/hqdefault.jpg)" alt="Watch Demo 1" width="100%"> \</a> \<br> \<strong>My Boyfriend's Understanding of Women Is Honestly a National Emergency 💀😭\</strong> \<br> \<a href="[https://youtube.com/shorts/UmqPKsvLTkU](https://youtube.com/shorts/UmqPKsvLTkU)">▶ Watch on YouTube\</a> \</td> \<td align="center" width="50%"> \<a href="[https://www.youtube.com/shorts/ZEkv28bEBXM](https://www.youtube.com/shorts/ZEkv28bEBXM)"> \<img src="[https://img.youtube.com/vi/ZEkv28bEBXM/hqdefault.jpg](https://img.youtube.com/vi/ZEkv28bEBXM/hqdefault.jpg)" alt="Watch Demo 2" width="100%"> \</a> \<br> \<strong>I discovered my wife's affair with my best friend, and his wife still has no idea!\</strong> \<br> \<a href="[https://www.youtube.com/shorts/ZEkv28bEBXM](https://www.youtube.com/shorts/ZEkv28bEBXM)">▶ Watch on YouTube\</a> \</td> \</tr> \</table>
+
+
+https://github.com/user-attachments/assets/3ab44e8d-4f36-40be-8c37-6f6883276b3f
+
+
 
 ---
 
